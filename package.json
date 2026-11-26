@@ -1,0 +1,11 @@
+{
+  "name": "3addad",
+  "version": "1.0.0",
+  "description": "Meter log and bill estimate for Egyptian electricity, water and gas, with a prepaid-card top-up reminder.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "test:e2e": "node tests/e2e.js"
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213d">
+<meta name="description" content="Meter log and bill estimate for Egyptian electricity, water and gas, with a prepaid-card top-up reminder.">
+<title>عدّاد - 3addad</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-u="elec">
+<header class="top">
+  <div class="brand"><span id="brandLogo" class="logo"></span><div><h1 id="brandName">عدّاد</h1><p id="brandTag"></p></div></div>
+  <button id="langBtn" class="langbtn" type="button">English</button>
+</header>
+<main id="app" aria-live="polite"></main>
+<nav class="bottom" aria-label="main">
+  <button data-nav="home" type="button"><span></span></button>
+  <button data-nav="log" type="button"><span></span></button>
+  <button id="fab" class="fab" type="button" aria-labelledby="fabLabel"><i id="fabIcon"></i><span id="fabLabel"></span></button>
+  <button data-nav="prepaid" type="button"><span></span></button>
+  <button data-nav="settings" type="button"><span></span></button>
+</nav>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:1rem">This app needs JavaScript. / التطبيق ده محتاج جافاسكريبت.</p></noscript>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
