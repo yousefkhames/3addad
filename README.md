@@ -14,6 +14,15 @@
 <img src="docs/04-prepaid.png" width="210" alt="Prepaid card balance and reminder">
 </p>
 
+## Screenshots
+
+Captured from the live site (https://yousefkhames.github.io/3addad/).
+
+<p>
+  <img src="docs/screenshots/live-desktop.png" alt="3addad desktop view" width="640">
+  <img src="docs/screenshots/live-mobile.png" alt="3addad mobile view" width="200">
+</p>
+
 ## The pitch
 
 Egyptian electricity, water and gas bills are tiered: the more you use, the higher the price per unit. Most people only learn the number when the bill (or the prepaid card) runs out. 3addad is a pocket meter log. Type the reading from your meter once in a while and it shows:
