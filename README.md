@@ -89,3 +89,10 @@ Tests: `npm test` for the unit tests. `npm run test:e2e` starts a local server a
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+
+## Demo / portfolio project
+
+Static GitHub Pages site. Data stays in your browser. Sample data is fictional and results are not professional, legal, medical or financial advice.
+
+By Yousef Khames · من تطوير يوسف خميس
